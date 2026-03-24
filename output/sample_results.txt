@@ -1,0 +1,21 @@
+Teams (10 total)
+    - Information Technology
+    - Software
+    - Customer Support
+    - Finance
+    - Marketing
+    - Product
+    - QA
+    - Data
+    - Legal & Compliance
+    - Safety & Security
+
+Gambling Harm Research Areas
+    - Risk analysis via BetBuddy analytics platform
+    - Product-related risk factors (volatility, autoplay, stake limits)
+    - Safer gambling tool adoption (deposit limits, self-exclusion)
+    - Funding of independent external research
+
+Estonia Job Links
+    Tartu:   https://jobs.smartrecruiters.com/Playtech/744000000000000-some-role-tartu
+    Tallinn: https://jobs.smartrecruiters.com/Playtech/744000000000000-some-role-tallinn
